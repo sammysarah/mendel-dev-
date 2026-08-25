@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8"><title>Mendel Swarm Kit</title>
+    <style>body{font-family:Arial;background:#111;color:#eee;padding:40px;text-align:center}.card{background:#222;padding:30px;border-radius:8px;display:inline-block;border:1px solid #444}button{background:#4da6ff;color:#111;border:none;padding:12px 24px;font-size:16px;font-weight:bold;border-radius:4px;cursor:pointer;margin-top:20px}</style>
+</head>
+<body>
+    <div class="card">
+        <h2>Mendel Swarm Kit</h2>
+        <p>Autonome Multi-Agenten System Architektur</p>
+        <h3>€99.00</h3>
+        <button onclick="fetch('/api/v1/payment/revolut-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({product_id:'Mendel Swarm Kit',amount_eur:99.0})}).then(r=>r.json()).then(d=>{if(d.payment_url)window.location.href=d.payment_url})">Jetzt kaufen</button>
+    </div>
+</body>
+</html>

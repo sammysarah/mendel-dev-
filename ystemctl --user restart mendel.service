@@ -1,0 +1,21 @@
+[0;1;32m●[0m mendel.service - Mendel Autonomous Core & Master Orchestrator
+     Loaded: loaded (]8;;file://penguin/home/sammy/.config/systemd/user/mendel.service\/home/sammy/.config/systemd/user/mendel.service]8;;\; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2026-08-25 01:02:14 CEST; 6h ago
+ Invocation: 2ad81292e2db4a328a2034cb0d4f66f8
+   Main PID: 372 (python3)
+      Tasks: 1[0;38:5:245m (limit: 3294)[0m
+     Memory: 196.4M (peak: 247M)
+        CPU: 7min 54.052s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/mendel.service
+             └─[0;38:5:245m372 /usr/bin/python3 /home/sammy/mendel-dev/mendel_master.py[0m
+
+Aug 25 07:58:04 penguin python3[372]: [-] API nicht erreichbar: HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: /pipeline/run (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f113d8959d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Aug 25 07:58:04 penguin python3[372]: [+] Autonomer Zyklus abgeschlossen. Bereit für nächste Phase.
+Aug 25 07:58:04 penguin python3[372]: [*] Starte Mendel Master-Zyklus...
+Aug 25 07:58:04 penguin python3[372]: [-] API nicht erreichbar: HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: /pipeline/run (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f113d8959d0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Aug 25 07:58:04 penguin python3[372]: [+] Autonomer Zyklus abgeschlossen. Bereit für nächste Phase.
+Aug 25 07:58:04 penguin python3[372]: [*] Starte Mendel Master-Zyklus...
+Aug 25 07:58:04 penguin python3[372]: [-] API nicht erreichbar: HTTPConnectionPool(host='127.0.0.1', port=8002): Max retries exceeded with url: /pipeline/run (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f113d894f30>: Failed to establish a new connection: [Errno 111] Connection refused'))
+Aug 25 07:58:04 penguin python3[37721]: [+] Lizenzschlüssel generiert für Mendel Advanced Multi-Agent Swarm Kit:
+Aug 25 07:58:04 penguin python3[37721]:     Key: MENDEL-ef35e710-823e8b48-c97b593c-8aec9119
+Aug 25 07:58:04 penguin python3[37722]: [+] Backup erfolgreich erstellt: /home/sammy/mendel-dev/backups/nexus_queue_backup_20260825_075804.db
